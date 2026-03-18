@@ -1,0 +1,27 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: grid;
+    place-items: center;
+}
+
+#color-code{
+    margin-top: 15vh;
+}
+
+#options-container{
+    display: grid;
+    grid-template-columns: repeat(3, 0fr);
+}
+
+#options-container >div{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#options-container >div:hover{
+    scale : 1.1;
+    transition: 0.5s all;
+}
